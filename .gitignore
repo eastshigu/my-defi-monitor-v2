@@ -1,0 +1,14 @@
+# 忽略敏感配置
+config.json
+
+# Python 垃圾
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+*.log
+
+# macOS 系統
+.DS_Store
